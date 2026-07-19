@@ -1,0 +1,8 @@
+g++ -O3 -fopenmp SNN_Model_Final.cpp -o SNN_Model_Final.exe
+./SNN_Model_Final.exe
+
+g++ -O3 -fopenmp SNN_EncoderDecoder_V3.cpp -o SNN_EncoderDecoder_V3.exe
+./SNN_EncoderDecoder_V3.exe
+
+g++ model_2.cpp -o model_2.exe
+./model_2.exe

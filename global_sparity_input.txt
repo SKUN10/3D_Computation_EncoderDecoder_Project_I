@@ -1,0 +1,11 @@
+input layer 1: 40/500 = 8% -> nhưng cần upscale do cin = 1 -> cin = 3
+    Đã scale: cin 1: 21/500 = 4.2%
+                cin 2: 361/500 = 72.2 %
+                cin 3: 476/500 = 95.2 %
+input layer 2: 1600/2800 = 57,14%
+input layer 3: 2166/2800 = 77,35%
+input layer 4: 2177/2800 = 77.75%
+input layer 5: 1762/2400 = 73,42%
+input layer 6: 2153/2800 = 76,89%
+input layer 7: 2101/2800 = 75,04%
+input layer 8: 2153/2800 = 76,89%
